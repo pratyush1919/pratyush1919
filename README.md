@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-🎓 **B.Tech CSE (AI & ML)** @ VIT Bhopal University
+🎓 **B.Tech CSE (AI & ML)** @ Vellore Institute of Technology
 
 🤖 Passionate about **Artificial Intelligence, Machine Learning, and Computer Vision**
 
