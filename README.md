@@ -48,8 +48,6 @@
 - LinkedIn: https://www.linkedin.com/in/pratyush-shukla-7028a3277/
 - Email: pratyush12999@gmail.com
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pratyush1919&show_icons=true)
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pratyush1919&layout=compact)
