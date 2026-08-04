@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi there 👋, I'm Pratyush Shukla
 
-<!--
-**pratyush1919/pratyush1919** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) @ Vellore Institute of Technology
 
-Here are some ideas to get you started:
+🤖 Aspiring AI Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Building AI applications using Python, Java & FastAPI
+
+📚 Currently learning
+- Machine Learning
+- Computer Vision
+- DSA in Java
+- AI Agents & LLMs
+
+## 🛠 Tech Stack
+
+**Languages**
+- Python
+- Java
+- SQL
+
+**AI/ML**
+- Scikit-Learn
+- OpenCV
+- NumPy
+- Pandas
+
+**Web**
+- FastAPI
+- HTML
+- CSS
+- JavaScript
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+## 🚀 Projects
+
+- Gesture Volume Control
+- Sentiment Analyzer
+- PDF to E-course Converter
+- AI Portfolio Website
+
+## 📫 Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/pratyush-shukla-7028a3277/
+- Email: pratyush12999@gmail.com
